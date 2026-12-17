@@ -6,7 +6,7 @@ buys a coin only when its book shows rising reserves over two batches with sever
 distinct buyers behind the move, ranks every qualifying coin by that growth, and fills the
 five slots with the strongest names first.
 
-Positions leave quickly: a 25 percent take profit, a 12 percent stop, a short time limit
+Positions leave quickly: a 26 percent take profit, a 12 percent stop, a short time limit
 or a stagnation check, whichever comes first. The freed slot is offered to the next best
 candidate on the same batch, so the desk keeps turning over instead of sitting in dead
 coins.
@@ -29,8 +29,8 @@ STAKE_LAMPORTS = SOL // 50
 MIN_STAKE_LAMPORTS = SOL // 80
 SLIPPAGE_BPS = 10_000
 
-TAKE_PROFIT_BPS = 2_800
-STOP_LOSS_BPS = 1_000
+TAKE_PROFIT_BPS = 2_600
+STOP_LOSS_BPS = 1_200
 TIME_LIMIT_SLOTS = 2_000
 STAGNANT_SLOTS = 500
 STAGNANT_MIN_BPS = 300
